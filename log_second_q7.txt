@@ -1,0 +1,8 @@
+q=7 n=2 types=2 (mod transpose 2) by #labels {"2":1,"3":1} t=0.001s
+q=7 n=3 types=18 (mod transpose 12) by #labels {"3":3,"4":5,"5":5,"6":4,"7":1} t=0.013s
+q=7 n=4 types=179 (mod transpose 102) by #labels {"4":7,"5":23,"6":51,"7":98} t=1.183s
+q=7 n=5 types=424 (mod transpose 219) by #labels {"5":18,"6":88,"7":318} t=4.558s
+q=7 n=6 types=351 (mod transpose 189) by #labels {"6":43,"7":308} t=15.548s
+q=7 n=7 types=111 (mod transpose 58) by #labels {"6":1,"7":110} t=18.074s
+q=7 n=8 types=3 (mod transpose 2) by #labels {"7":3} t=19.434s
+q=7 n=9 types=0 (mod transpose 0) by #labels {} t=19.442s
