@@ -1,6 +1,6 @@
-# Erdős #539: h(5..11) = 5, 6, 6, 7, 8, 8, 9
+# Erdős #539: h(5..13) = 5, 6, 6, 7, 8, 8, 9, 10, 10
 
-h(n) is the least number of distinct values a/gcd(a,b) over n-element sets of positive integers. This repository gives the exact values for n = 5 to 11, found by an exhaustive computer search with no bound on the integers. Partial result: the growth of h(n) remains open.
+h(n) is the least number of distinct values a/gcd(a,b) over n-element sets of positive integers. This repository gives the exact values for n = 5 to 13, found by an exhaustive computer search with no bound on the integers. Partial result: the growth of h(n) remains open.
 
 See `RESEARCH.md` for claims, method, checks and limits.
 
